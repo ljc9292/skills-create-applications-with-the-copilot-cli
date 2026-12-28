@@ -73,17 +73,19 @@ To learn about what I can do:
 /cwd [directory] - Change working directory or show current directory
 /delegate <prompt> - Delegate tasks to remote repository with AI-generated PR
 /exit, /quit - Exit the CLI
+/share [file|gist] [path] - Share session to markdown file or GitHub gist
+/feedback - Provide feedback about the CLI
 /help - Show help for interactive commands
 /list-dirs - Display all allowed directories for file access
 /login - Log in to Copilot
 /logout - Log out of Copilot
 /mcp [show|add|edit|delete|disable|enable] [server-name] - Manage MCP server configuration
-/model [model] - Select a model for the current session
+/model [model] - Select a model to use
 /reset-allowed-tools - Reset the list of allowed tools
 /session - Show information about the current session
-/share [file|gist] [path] - Share session to markdown file or GitHub gist
+/skills [list|info|add|remove|reload] [args...] - Manage skills for enhanced capabilities
 /terminal-setup - Configure terminal for multiline input support (Shift+Enter and Ctrl+Enter)
 /theme [show|set|list] [auto|dark|light] - View or configure the terminal theme
 /usage - Display session usage metrics
-/user [show|list|switch] [username] - Manage GitHub user profiles
+/user [show|list|switch] [args...] - Manage GitHub user profiles
 ```
